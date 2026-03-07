@@ -1,0 +1,6 @@
+# Menyembunyikan file konfigurasi rahasia
+.env
+
+# Menyembunyikan file hasil kompilasi (jika ada)
+*.exe
+*.out
