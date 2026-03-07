@@ -37,3 +37,19 @@ To prove the system's resilience, a custom load-testing script (`load_tester.go`
 ```bash
 git clone [https://github.com/TritonF721-RBR/Golang.git](https://github.com/TritonF721-RBR/Golang.git)
 cd Golang/flash-sale-engine
+```
+
+**2. Setup Database**
+Ensure PostgreSQL is running locally. Create a database named `flashsale_db.` The system will auto-migrate the tables and seed the initial product data.
+
+**3. Configure Environment**
+Adjust the database credentials (DSN) in `config/database.go` or map it via a `.env` file to match your local PostgreSQL setup.
+
+**4. Start the Server**
+```go run main.go```
+
+**5. Run the Load Test (Simulate Attack)**
+Open a separate terminal and run the load tester to shoot 10,000 concurrent requests:
+```go run load_tester.go```
+
+Developed by TritonF721
